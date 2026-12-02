@@ -1,0 +1,11 @@
+node_modules/
+session/
+sessions/
+data/*
+!data/
+!data/bot_config.json
+.env
+.env*
+!.env.example
+*.log
+.DS_Store
