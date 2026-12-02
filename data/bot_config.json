@@ -1,0 +1,40 @@
+{
+  "botName": "ALI MD",
+  "ownerName": "ADMIN",
+  "newsletterJid": "120363414146747659@newsletter",
+  "newsletterName": "ALI MD",
+  "miniPairUrl": "https://your-portal-url.example.com",
+  "mainPairUrl": "https://your-main-pair-url.example.com",
+  "channelCardEnabled": true,
+  "manualChannelCard": false,
+  "prefix": ".",
+  "mode": "public",
+  "owners": [
+    "923077033684"
+  ],
+  "banned": [],
+  "autoread": false,
+  "autoviewStatus": false,
+  "autotyping": false,
+  "autorecord": false,
+  "antidelete": false,
+  "autovv": false,
+  "anticall": false,
+  "autoreact": false,
+  "autoFollowChannels": [],
+  "autoJoinGroups": [],
+  "arcChannels": {},
+  "arcEnabled": true,
+  "arcLocked": false,
+  "arcBlocked": {},
+  "selfArcChannels": {},
+  "channelForwarder": {
+    "enabled": true,
+    "targetJid": "",
+    "channelTargets": {}
+  },
+  "miniClusterNodes": [],
+  "groups": {},
+  "premiumUsers": {},
+  "premiumRewards": {}
+}
